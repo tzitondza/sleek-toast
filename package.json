@@ -1,0 +1,39 @@
+{
+    "name": "sleek-toast",
+    "version": "1.0.0",
+    "description": "Sleek animated toast messages for React, Next.js, and React Native with global context and queue support.",
+    "main": "index.js",
+    "types": "index.d.ts",
+    "files": [
+        "index.js",
+        "index.d.ts",
+        "src/",
+        "README.md",
+        "examples/"
+    ],
+    "keywords": [
+        "toast",
+        "react-native",
+        "react",
+        "nextjs",
+        "notification",
+        "animation",
+        "pulse",
+        "fade",
+        "slide"
+    ],
+    "author": "LINDELWA HLAWE",
+    "license": "MIT",
+    "homepage": "https://github.com/tzitondza/sleek-toast",
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/tzitondza/sleek-toast.git"
+    },
+    "dependencies": {
+        "framer-motion": "^12.23.24",
+        "react-native-reanimated": "^4.1.5"
+    },
+    "devDependencies": {
+        "@types/react": "^19.2.7"
+    }
+}
