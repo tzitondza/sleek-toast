@@ -1,7 +1,7 @@
 import React from "react";
 import { View, StyleSheet, Platform } from "react-native";
 import ToastMessage from "./ToastMessage";
-import { ToastOptions } from "../../index";
+import { ToastOptions } from "../types"; 
 
 interface ToastContainerProps {
   toasts: ToastOptions[];
